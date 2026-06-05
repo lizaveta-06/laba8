@@ -1,0 +1,3 @@
+C:/laba8/build/CMakeFiles/laba8.dir
+C:/laba8/build/CMakeFiles/edit_cache.dir
+C:/laba8/build/CMakeFiles/rebuild_cache.dir

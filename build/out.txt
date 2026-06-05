@@ -1,0 +1,4 @@
+Image loaded
+Original SHA256: 6b5dd5cb72a8c47da2a3c3a2ad9305bd8598dff08f1939e0073c313fc364bcf7
+After modification: 2c616120620715844e1c9dec659f875fc2ade132e139b3ca9116e5e54a17dda7
+SHA256 is different
